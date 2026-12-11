@@ -36,19 +36,19 @@ This project focuses on analyzing retail sales data using MySQL. The goal is to 
 ## Screenshots
 
 ### 1. Sales Data
-![Sales Data](1.%20Sales%20Data.png)
+![Sales Data](<1. Sales Data.png>)
 
 ### 2. Product-wise Sales Analysis
-![Product-wise Sales Analysis](2.%20Product-wise%20Sales%20Analysis.png)
+![Product-wise Sales Analysis](<2. Product-wise Sales Analysis.png>)
 
 ### 3. Customer Analysis (JOIN)
-![Customer Analysis](3.%20Customer%20Analysis%20%28JOIN%29.png)
+![Customer Analysis](<3. Customer Analysis (JOIN).png>)
 
 ### 4. Monthly Sales Analysis
-![Monthly Sales Analysis](4.%20Monthly%20Sales%20Analysis.png)
+![Monthly Sales Analysis](<4. Monthly Sales Analysis.png>)
 
 ### 5. Overall Sales KPI
-![Overall Sales KPI](5.%20Overall%20Sales%20KPI.png)
+![Overall Sales KPI](<5. Overall Sales KPI.png>)
 
 ## Conclusion
 This project helped me practice SQL queries and understand how to analyze retail sales data to generate meaningful business insights.
